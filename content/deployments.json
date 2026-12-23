@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "north-sea-offshore",
+    "title": "Sub-Millimeter Turbine Blade Mapping at 24 Knots Crosswind",
+    "client": "Nordic Offshore Wind Consortium",
+    "category": "energy",
+    "location": "Stavanger Sector, North Sea",
+    "publishedAt": "2026-10-14",
+    "summary": "Deployed six VERGE R-01 autonomous pods across 42 offshore turbines, replacing rope-access visual checks with continuous LiDAR and thermal twin capture.",
+    "challenge": "Manual offshore rope inspections required calm sea windows below 10 knots and grounded individual turbines for up to 14 hours per audit. Micro-fractures on leading edges routinely went undetected between annual service cycles, causing expensive emergency blade swaps.",
+    "solution": "Fleet operators launched R-01 units configured with Dual Thermal optics and Extended 95 Wh packs directly from service vessels. Edge neural inference flagged delamination anomalies in real time, pushing georeferenced OBJ point clouds into maintenance scheduling before crew disembarkation.",
+    "metrics": [
+      { "label": "Inspection Downtime", "value": "-78%", "unit": "per turbine" },
+      { "label": "Point Cloud Density", "value": "1.8M", "unit": "pts / sec" },
+      { "label": "Max Wind Hold", "value": "24 kts", "unit": "sustained" }
+    ],
+    "hardwareConfig": {
+      "sensor": "thermal-dual",
+      "compute": "dual-neural",
+      "battery": "extended-95",
+      "unitCount": 6
+    },
+    "seo": {
+      "title": "North Sea Offshore Wind Deployment — VERGE R-01 Case Study",
+      "description": "How six autonomous VERGE R-01 inspection pods cut offshore turbine downtime by 78% with real-time LiDAR and thermal imaging in 24-knot crosswinds."
+    }
+  },
+  {
+    "slug": "zurich-grid-substation",
+    "title": "Zero-Outage High-Voltage Busbar Telemetry Across 18 Substations",
+    "client": "Helvetia Grid Transmission",
+    "category": "infrastructure",
+    "location": "Canton of Zurich, Switzerland",
+    "publishedAt": "2026-09-02",
+    "summary": "Continuous night-shift solid-state LiDAR and hotspot sweeps across energized 380 kV transmission yards without interrupting municipal power routing.",
+    "challenge": "Legacy tripod scans inside live substations forced strict exclusion zones and delayed preventive maintenance sign-offs by weeks. Winter icing events increased hotspot risk across aging switchgear bushings.",
+    "solution": "Automated R-01 ground-and-air docking loops executed repeatable 1.2 mm tolerance sweeps every 48 hours. On-device Orin edge compute diffed each scan against the baseline CAD model, emitting alerts only when thermal drift exceeded +6°C.",
+    "metrics": [
+      { "label": "Scan Accuracy", "value": "1.2 mm", "unit": "RMSE" },
+      { "label": "Outage Hours", "value": "0 hrs", "unit": "live yard" },
+      { "label": "Audit Cadence", "value": "48 hrs", "unit": "automated" }
+    ],
+    "hardwareConfig": {
+      "sensor": "lidar-solid",
+      "compute": "edge-orin",
+      "battery": "standard-60",
+      "unitCount": 4
+    },
+    "seo": {
+      "title": "Zurich High-Voltage Substation Audit — VERGE R-01 Case Study",
+      "description": "Zero-outage automated 380 kV substation telemetry using solid-state LiDAR and edge thermal drift detection at 1.2 mm accuracy."
+    }
+  },
+  {
+    "slug": "atacama-solar-array",
+    "title": "Autonomous Multispectral Yield Auditing Over 640 MW PV Fields",
+    "client": "Andes Solar Ventures",
+    "category": "energy",
+    "location": "Antofagasta, Chile",
+    "publishedAt": "2026-08-19",
+    "summary": "Mapped 1.1 million photovoltaic strings under extreme high-altitude UV glare, isolating PID degradation and dust occlusion patterns before peak summer load.",
+    "challenge": "Manual handheld IV-curve sampling inspected less than 3% of panel rows each quarter. Fine desert silt and hairline micro-cracks silently eroded annual output across remote highland sites.",
+    "solution": "Multispectral R-01 payloads flew dusk-to-dawn corridors with Extended 95 Wh endurance packs, completing 100% array coverage in five shifts and feeding prioritized cleaning routes straight into field ops ticketing.",
+    "metrics": [
+      { "label": "Array Coverage", "value": "100%", "unit": "vs 3% manual" },
+      { "label": "Recovered Yield", "value": "+4.1%", "unit": "annual MWh" },
+      { "label": "Flight Window", "value": "94 min", "unit": "per pack" }
+    ],
+    "hardwareConfig": {
+      "sensor": "multispectral",
+      "compute": "edge-orin",
+      "battery": "extended-95",
+      "unitCount": 8
+    },
+    "seo": {
+      "title": "Atacama 640 MW Solar Array Audit — VERGE R-01 Case Study",
+      "description": "Full-field multispectral inspection of 1.1 million photovoltaic panels in Chile recovering 4.1% annual energy yield."
+    }
+  },
+  {
+    "slug": "tokyo-hyperscale-dc",
+    "title": "Automated Thermal Corridor Verification for Tier-IV AI Compute Halls",
+    "client": "Kanto Core Cloud Systems",
+    "category": "datacenter",
+    "location": "Inzai, Greater Tokyo",
+    "publishedAt": "2026-11-08",
+    "summary": "Continuous hot-aisle containment checks and optical rack inventorying across 120 MW liquid-cooled GPU halls running 24/7.",
+    "challenge": "High-density liquid-cooled AI racks introduce rapid thermal excursions whenever manifold valves drift by fractions of a degree. Static ceiling sensors created blind spots inside narrow containment aisles.",
+    "solution": "Indoor-mapped R-01 pods navigated GPS-denied aisles using solid-state LiDAR SLAM and Dual Thermal arrays, updating digital rack twins every two hours with zero disruption to site security protocols.",
+    "metrics": [
+      { "label": "Thermal Precision", "value": "0.1°C", "unit": "NETD" },
+      { "label": "Blind Spots", "value": "0", "unit": "verified" },
+      { "label": "Re-Scan Interval", "value": "2 hrs", "unit": "continuous" }
+    ],
+    "hardwareConfig": {
+      "sensor": "thermal-dual",
+      "compute": "dual-neural",
+      "battery": "standard-60",
+      "unitCount": 5
+    },
+    "seo": {
+      "title": "Tokyo Hyperscale Data Center Telemetry — VERGE R-01 Case Study",
+      "description": "GPS-denied thermal corridor verification and digital rack twinning inside 120 MW liquid-cooled AI compute halls."
+    }
+  }
+]
